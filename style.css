@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap');
+
+:root{
+    --Green-500: hsl(171, 66%, 44%);
+    --Blue-100: hsl(233, 100%, 69%);
+
+    --Gray-700: hsl(210, 10%, 33%);
+    --Gray-500: hsl(201, 11%, 66%);
+
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    font-family: "Bai Jamjuree";
+    font-size: 18px;
+    color:var(--Gray-500);
+    background-image: url(/images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    line-height: 2rem;
+    max-inline-size: 90rem;
+ 
+}
+
+h1,h2,h3{
+    color:var(--Gray-700);
+}
+.first-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-block: 5rem;
+    gap:2rem;
+    img{
+        width:fit-content;
+    }
+    h1{
+        font-weight: 600;
+        font-size: 40px;
+    }
+    p{
+        width: 40rem;
+        text-align: center;
+        font-size: 18px;
+    }
+    
+}
+
+.device-flex{
+    display: flex;
+    
+}
+.ios, .mac{
+    border-radius:50px;
+    padding: 1rem 3rem;
+    font-weight: 600;
+    font-size: 18px;
+    color: white;
+}
+.ios{
+    background-color:var(--Green-500);
+    border-top: none; 
+
+    border-color: var(--Green-500);  
+}
+.mac{
+    background-color:var(--Blue-100);
+}
+
+.simple-para{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding-block: 2rem;
+    h2{
+        font-size: 35px;
+    }
+    p{
+        padding-block: 2rem;
+        width: 45rem;
+    }
+    
+    
+}
+.feature-flex{
+    display: flex;
+}
+.feature-pane{
+    padding-inline:6rem;
+}
+.feature-pane>*{
+    padding-block: 1.75rem;
+    
+    h3{
+        font-size: 24px;
+    }
+}
+
+.feature-box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    
+    div{
+        text-align: center;
+        
+        *{
+            min-height: 45px;
+        }
+    }
+}
+.logo-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-block: 10rem;
+    img{
+        height: 40px;
+    }
+}
+
+.center-image{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(240, 239, 239);
+    padding-block: 2rem;
+    margin-block-start: 8rem;
+    
+    
+}
+
+ul{
+ 
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    list-style: none;
+    color:var(--Gray-700);
+    li{
+        padding: 0.35rem;
+    }
+    
+    
+}
+footer img{
+    
+    max-width:50px;
+    height: fit-content;
+}
+.logos{
+    
+    img{
+        
+        width: 25px;
+        margin:10px;
+    }
+}
